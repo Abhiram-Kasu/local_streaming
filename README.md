@@ -2,4 +2,4 @@
 
 A local file server that will stream video content over local wifi
 
-Code is [here](https://github.com/Abhiram-Kasu/local_streaming/blob/main/src/main.rs)
+Code is [here](https://syrup.abhiram-kasu.workers.dev/r/local_streaming)
